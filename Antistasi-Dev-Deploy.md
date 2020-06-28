@@ -7,7 +7,7 @@ Without further changes, you may run the executable, at which it will perform th
 1. Read the mission version from `A3-Antistasi\StringTable.xml`. (If error then it will use version 2-X).
 2. Make a copy of `A3-Antistasi` src for each template; Add each template to the source; Then include the version in the folder name.
 3. It will output the template into your `Arma 3-Other Profiles/_PlayerName_/mpmissions` folder. <br/>
-   If you are not logged into Arma 3, it will then output into `packaged_missions` inside the repository.<br/>
+   If you are not logged into Arma 3, it will then output into `PackagedMissions` inside the repository.<br/>
 
 <br/>
 
@@ -61,5 +61,9 @@ This is not necessary if the process's StandardOutput has being redirected. ie: 
 This will respond to each message with a yes confirmation.
 This may cause ADD to close without an error being shown to the user.
 Recommended if ADD's StanardOutput is being redirected to a program that does not have a console window for it.
+
+## Technical Specifications 
+* Shortcuts,Batches etc. won't change its current directory.
+* A valid map template has a "." in its directory name. The map templates should be in `A3-Antistasi/Map-Templates`.
 
 ## Further operations can be enabled from Antistasi Dev Deploy Configurator.
