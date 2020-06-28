@@ -1,7 +1,7 @@
 # Welcome to the Arma-3-Dev-Deploy wiki!
 
 
-[Antistasi Dev Deploy -Getting Started]()<br/>
+[Antistasi Dev Deploy](https://github.com/CalebSerafin/Arma-3-Dev-Deploy/wiki/Antistasi-Dev-Deploy)<br/>
 _Dynamically deploys any map template_
 
 [Antistasi Dev Deploy Configurator -Gettings Started]()<br/>
