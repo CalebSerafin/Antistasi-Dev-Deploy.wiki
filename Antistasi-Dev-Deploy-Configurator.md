@@ -45,3 +45,6 @@ Will save settings to the registry.<br/>
 This will execute Antistasi Dev Deploy from the last path it was found.<br/>
 This path is stored in the registry:<br/>
 `Computer\HKEY_CURRENT_USER\Software\Caleb Serafin\Arma 3 Dev Deploy\Antistasi Dev Deploy` Key:`ADD Last Path` (REG_SZ)<br/>
+
+# Registry Foot Print:
+[Registry Foot Print](https://i.imgur.com/WjyuX5G.png)
