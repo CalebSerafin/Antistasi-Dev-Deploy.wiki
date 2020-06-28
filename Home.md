@@ -1,3 +1,5 @@
+**Please find the binaries at https://github.com/CalebSerafin/Arma-3-Dev-Deploy/releases/tag/v4.**
+***
 # [Antistasi Dev Deploy](https://github.com/CalebSerafin/Arma-3-Dev-Deploy/wiki/Antistasi-Dev-Deploy)<br/>
 _Dynamically deploys any map template_
 
