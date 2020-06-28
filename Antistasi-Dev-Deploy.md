@@ -34,13 +34,13 @@ NOTE: the Configurator can override some of these settings.
 See https://github.com/CalebSerafin/Arma-3-Dev-Deploy for details.
 ```
 
-### `/f` filter
+### `/f` Filter
 It is recommended to use ADD Configuration with this option.<br/>
 Filters which Map-Templates to pack.<br/>
 A comma-separated list without quotes is grabbed from the registry:<br/>
 `Computer\HKEY_CURRENT_USER\Software\Caleb Serafin\Arma 3 Dev Deploy\Antistasi Dev Deploy` Key:`Map-Templates Filter List` (REG_SZ)
 
-### `/f=` filter from this list
+### `/f=` Filter from this list
 Filters which Map-Templates to pack.<br/>
 Provide a comma-separated list inside a single pair of quotes. NOTE: each map-template name must not be  quoted.<br/>
 EG: `Tools\"Antistasi Dev Deploy" /f="Antistasi-Altis.Altis,Antistasi-Stratis.Stratis"`
@@ -63,7 +63,7 @@ This may cause ADD to close without an error being shown to the user.
 Recommended if ADD's StanardOutput is being redirected to a program that does not have a console window for it.
 
 ## Technical Specifications 
-* Shortcuts,Batches etc. won't change its current directory.
+* Shortcuts, Batches etc. won't change its current directory.
 * A valid map template has a "." in its directory name. The map templates should be in `A3-Antistasi/Map-Templates`.
 
 ## Further operations can be enabled from Antistasi Dev Deploy Configurator.
