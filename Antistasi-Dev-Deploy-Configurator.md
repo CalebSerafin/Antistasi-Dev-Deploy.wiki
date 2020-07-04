@@ -1,6 +1,7 @@
 ![ADDC UI](https://i.imgur.com/f3gcUoq.png)
 
 # Basic
+**REQUIRES ANTISTASI DEV DEPLOY**<br/>
 ADDC allows users to have finer control over what ADD does.<br/>
 It is a WinForms Application<br/>
 
