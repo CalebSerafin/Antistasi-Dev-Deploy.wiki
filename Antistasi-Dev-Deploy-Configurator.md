@@ -26,7 +26,7 @@ Or alternatively use the `...` button to select multiple Map-Template folders.<b
 The Map-Templates specified do not include a path; as that is handled in Override Source Folder.<br/>
 
 ### Force Open Output Folder
-This will cause ADD to open the folder when the Map-Templates were packed.<br/>
+This will cause ADD to open the folder when the Map-Templates where packed.<br/>
 Might be helpful if you cannot locate it by hand.<br/>
 
 ### Force PBO
