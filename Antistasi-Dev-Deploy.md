@@ -66,4 +66,4 @@ Recommended if ADD's StanardOutput is being redirected to a program that does no
 * Shortcuts, Batches etc. won't change its current directory.
 * A valid map template has a "." in its directory name. The map templates should be in `A3-Antistasi/Map-Templates`.
 
-## Further operations can be enabled from Antistasi Dev Deploy Configurator.
+## Further operations can be enabled from [Antistasi Dev Deploy Configurator](https://github.com/CalebSerafin/Arma-3-Dev-Deploy/wiki/Antistasi-Dev-Deploy-Configurator).
