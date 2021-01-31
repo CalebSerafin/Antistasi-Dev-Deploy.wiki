@@ -4,6 +4,7 @@
 **REQUIRES ANTISTASI DEV DEPLOY**<br/>
 ADDC allows users to have finer control over what ADD does.<br/>
 It is a WinForms Application<br/>
+[Download Latest Configurator.exe](https://github.com/CalebSerafin/Antistasi-Dev-Deploy/releases/latest)
 
 # Controls and Fields
 ### Override Source Folder
