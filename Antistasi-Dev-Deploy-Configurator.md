@@ -44,7 +44,7 @@ Will save settings to the registry.<br/>
 `Computer\HKEY_CURRENT_USER\Software\Caleb Serafin\Arma 3 Dev Deploy\Antistasi Dev Deploy`<br/>
 
 ### Run ADD
-This will execute Antistasi Dev Deploy from the last path it was found.<br/>
+Will save settings and execute Antistasi Dev Deploy from the last path it was found.<br/>
 This path is stored in the registry:<br/>
 `Computer\HKEY_CURRENT_USER\Software\Caleb Serafin\Arma 3 Dev Deploy\Antistasi Dev Deploy` Key:`ADD Last Path` (REG_SZ)<br/>
 
